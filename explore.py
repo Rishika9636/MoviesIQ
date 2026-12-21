@@ -1,0 +1,1 @@
+streamlit run MovieIQ.py
