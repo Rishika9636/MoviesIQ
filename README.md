@@ -41,7 +41,7 @@ pip install -r requirements.txt
 streamlit run MovieIQ.py
 ```
 
-Then open http://localhost:8501 in your browser.
+Then open https://moviesiq-ejrvpokuixbemnbfetuhqg.streamlit.app/
 
 ## Repository files
 
@@ -50,7 +50,3 @@ Then open http://localhost:8501 in your browser.
 | `MovieIQ.py` | Streamlit dashboard |
 | `movies.csv` | Dataset |
 | `requirements.txt` | Python libraries needed to run the app |
-
-## Limitations
-
-The dataset appears synthetic, and the available features carry little predictive signal, so the model should be treated as a demonstration, not a tool for real investment decisions. Better results would need real, pre-release data such as cast, director, studio, release date and marketing spend.
